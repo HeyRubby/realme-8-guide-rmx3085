@@ -21,7 +21,7 @@ Sebelum memulai, pastikan perangkat Anda sesuai dengan spesifikasi berikut:
 > Proses modifikasi pada perangkat MediaTek memiliki risiko menyebabkan hilangnya partisi modem/sinyal (`nvram` & `nvdata`). Jika partisi ini rusak atau terhapus, ponsel Anda akan mengalami **IMEI Hilang (Null)** dan tidak akan mendapatkan sinyal seluler.
 > 
 > **Aturan Emas Panduan Ini:**
-> 1. **JANGAN PERNAH** melewatkan langkah **Backup Total Perawan** di Bab 2 sebelum menyentuh tool penulisan data seperti SP Flash Tool.
+> 1. **JANGAN PERNAH** melewatkan langkah **Backup Total** di Bab 2 sebelum menyentuh tool penulisan data seperti SP Flash Tool.
 > 2. **JANGAN PERNAH** memilih opsi *Format All + Download* di SP Flash Tool saat downgrade di Bab 3. Selalu gunakan opsi *Download Only*.
 > 3. Simpan file backup total Anda di tempat yang sangat aman (misalnya: Google Drive pribadi, Flashdisk, atau PC).
 > 
@@ -33,7 +33,7 @@ Sebelum memulai, pastikan perangkat Anda sesuai dengan spesifikasi berikut:
 
 ```mermaid
 graph TD
-    A[01. Persiapan PC & Driver Resmi] --> B[02. BACKUP Total ROM Perawan]
+    A[01. Persiapan PC & Driver Resmi] --> B[02. BACKUP Total ROM]
     B --> C[03. Downgrade ke RUI 2.0 A.19]
     C --> D[04. Upgrade ke RUI 3.0 C.18]
     D --> E[05. Unlock Bootloader]
@@ -48,7 +48,7 @@ graph TD
 
 1. **[Bab 1: Persiapan Awal & Driver Resmi](01-persiapan-dan-driver.md)**
    * Instalasi Python, UsbDk, Driver Oppo USB, dan Platform-Tools (ADB & Fastboot) menggunakan tautan resmi developer.
-2. **[Bab 2: Backup Total Firmware Perawan (Full Dump)](02-backup-total-perawan.md)**
+2. **[Bab 2: Backup Total Firmware (Full Dump)](02-backup-total-perawan.md)**
    * LANGKAH PERTAMA & WAJIB: Cara membackup seluruh isi ponsel orisinal (*fresh stock*) menggunakan perintah `mtkclient` sebelum melakukan modifikasi apapun.
 3. **[Bab 3: Downgrade Firmware ke RUI 2.0 (A.19)](03-downgrade-firmware.md)**
    * Langkah aman melakukan flashing downgrade menggunakan SP Flash Tool untuk basis modifikasi.
