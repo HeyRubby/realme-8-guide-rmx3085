@@ -1,8 +1,8 @@
-# Bab 2: Backup Total Firmware Perawan (Full Dump)
+# Bab 2: Backup Total Firmware  (Full Dump)
 
 > [!CAUTION]
 > **JANGAN LEWATKAN LANGKAH INI!**
-> Langkah ini harus dilakukan **SEBELUM** Anda menggunakan SP Flash Tool, melakukan downgrade, upgrade, atau membuka kunci bootloader (UBL). Ponsel Anda saat ini masih dalam kondisi murni bawaan pabrik (perawan/fresh). Jika Anda membuat salinan mentahnya sekarang, Anda memiliki jaminan pemulihan 100% jika terjadi kesalahan fatal (*brick* total atau IMEI hilang) di kemudian hari.
+> Langkah ini harus dilakukan **SEBELUM** Anda menggunakan SP Flash Tool, melakukan downgrade, upgrade, atau membuka kunci bootloader (UBL). Ponsel Anda saat ini masih dalam kondisi murni bawaan pabrik (/fresh). Jika Anda membuat salinan mentahnya sekarang, Anda memiliki jaminan pemulihan 100% jika terjadi kesalahan fatal (*brick* total atau IMEI hilang) di kemudian hari.
 
 Di bab ini, kita akan membuat salinan mentah (*Full Dump*) dari seluruh partisi sistem Realme 8 Anda menggunakan **mtkclient**.
 
@@ -19,7 +19,7 @@ Untuk menghemat kapasitas penyimpanan PC dan mempercepat proses, kita akan **men
 ## 🛠️ Langkah-Langkah Backup Total (Full Dump)
 
 ### Langkah 1: Persiapan Folder di PC
-1. Buat folder baru di komputer Anda dengan nama **`Realme8_Backup_Perawan`** (misalnya di `C:\Realme8_Backup_Perawan`).
+1. Buat folder baru di komputer Anda dengan nama **`Realme8_Backup`** (misalnya di `C:\Realme8_Backup`).
 2. Pastikan PC memiliki ruang penyimpanan kosong minimal **30 GB - 50 GB** untuk menampung file dump sistem.
 
 ### Langkah 2: Menghubungkan Ponsel ke PC dalam Mode BROM
@@ -36,7 +36,7 @@ Untuk menghemat kapasitas penyimpanan PC dan mempercepat proses, kita akan **men
 Cabut kembali kabel USB dari ponsel, pastikan ponsel mati total. Jalankan perintah berikut di CMD untuk memulai proses backup total dengan melewati partisi data pengguna:
 
 ```bash
-python mtk rl --skip userdata C:\Realme8_Backup_Perawan
+python mtk rl --skip userdata C:\Realme8_Backup
 ```
 
 1. CMD akan menampilkan kembali status: *"Waiting for device in BROM mode..."*
@@ -48,7 +48,7 @@ python mtk rl --skip userdata C:\Realme8_Backup_Perawan
 ---
 
 ## 🔍 Cara Verifikasi Hasil Dump
-Buka folder `C:\Realme8_Backup_Perawan` di PC Anda dan pastikan:
+Buka folder `C:\Realme8_Backup` di PC Anda dan pastikan:
 1. Terdapat puluhan berkas `.img` yang sesuai dengan daftar partisi sistem.
 2. **Ukuran berkas tidak boleh 0 KB**. Berkas besar seperti `super.img` (sistem utama) akan berukuran beberapa Gigabyte, sedangkan berkas penting seperti `nvram.img` atau `recovery.img` biasanya berukuran megabyte (MB).
 3. Kompres folder tersebut menjadi format `.zip` atau `.rar` dan simpan di tempat yang aman (misalnya harddisk eksternal atau Google Drive).
@@ -61,9 +61,9 @@ Jika di masa mendatang ponsel Anda mengalami mati total (*hard brick*), tidak bi
 1. Buka CMD di folder `mtkclient`.
 2. Jalankan perintah:
    ```bash
-   python mtk wl C:\Realme8_Backup_Perawan
+   python mtk wl C:\Realme8_Backup
    ```
 3. Hubungkan ponsel dalam mode BROM (tahan tombol volume + & - dan colok USB).
-4. `mtkclient` akan menulis kembali semua partisi perawan tersebut ke ponsel Anda.
+4. `mtkclient` akan menulis kembali semua partisi  tersebut ke ponsel Anda.
 
 Jika verifikasi backup total telah selesai dan aman, Anda sekarang bebas dan aman 100% untuk memulai modifikasi! Mari kita lanjut ke **[Bab 3: Downgrade Firmware ke RUI 2.0 (A.19)](03-downgrade-firmware.md)**.
