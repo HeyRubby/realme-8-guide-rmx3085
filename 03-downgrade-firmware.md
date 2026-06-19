@@ -17,7 +17,7 @@ Di bab ini, kita akan melakukan downgrade dari versi Realme UI Anda saat ini (RU
 > 
 > Memilih opsi *Format All + Download* akan memformat habis seluruh partisi flash ponsel Anda, termasuk partisi khusus NVRAM dan NVDATA yang menyimpan nomor IMEI unik ponsel Anda. Jika ini terhapus, ponsel Anda akan kehilangan sinyal selamanya (IMEI Null) kecuali Anda melakukan re-write IMEI dengan alat khusus di konter.
 > 
-> **PASTIKAN** Anda sudah menyelesaikan **[Bab 2: Backup Total Firmware Perawan](02-backup-total-perawan.md)** sebelum melanjutkan flashing ini.
+> **PASTIKAN** Anda sudah menyelesaikan **[Bab 2: Backup Total Firmware](02-backup-total-perawan.md)** sebelum melanjutkan flashing ini.
 
 ---
 
